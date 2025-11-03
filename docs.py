@@ -1,7 +1,7 @@
 #Tags necesarios para documentacion con OpenAPI
 tags_metadata = [
     {
-        "name": "partidos",
-        "description": "Operaciones relacionadas con el CRUD de ingredientes",
+        "name": "Partidos",
+        "description": "Operaciones relacionadas con el CRUD de los partidos",
     }
 ]
